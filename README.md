@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة openpyxl للغة APL
 
 قراءة وكتابة ملفات Excel. كلمات عربية للغة APL تلف حزمة Python الحقيقية `openpyxl`.
